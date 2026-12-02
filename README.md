@@ -11,7 +11,7 @@
 | [末班環島列車](https://anthea1003-bit.github.io/last-train-taiwan/) | 用中英雙語的臺灣旅行遊戲，讓玩家透過沿途選擇推進旅程。 | 需求、規則、驗收與取捨 |
 | [霏霏的環島旅行](https://anthea1003-bit.github.io/feifei-adventure/) | 以環島闖關陪低年級孩子練習注音與數學，答錯也不扣分。 | 需求、規則、驗收與取捨 |
 | [樹模型與集成學習讀書會簡報](https://anthea1003-bit.github.io/ipas-tree-ensemble-presentation/) | 用茶感微繪風插圖，說明樹模型、集成學習與模型判斷的解釋方式。 | 需求、規則、驗收與取捨 |
-| [漢方私廚網頁原型](https://anthea1003-bit.github.io/hanfang-ai-private-chef/) | 依食材、過敏原與時間篩選示範食譜，試走選菜到陪煮的流程。 | 需求、規則、驗收與取捨 |
+| [漢方私廚網頁原型](https://anthea1003-bit.github.io/hanfang-ai-private-chef/) | 把食品級中藥食材（如枸杞、紅棗）拿來入菜：依食材、過敏原與時間篩選示範食譜，試走選菜到陪煮的流程。 | 需求、規則、驗收與取捨 |
 
 提出需求與規則、驗收結果、決定取捨；程式由 AI 工具（Codex／Claude）產生。
 
